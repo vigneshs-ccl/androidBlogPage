@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  height: 100vh;
+  width: 100%;
+  font-family: "Open Sans", sans-serif;
+}
+
+/* Header Section Styles */
+
+header {
+  background: #202124;
+  height: 104px;
+  padding: 10px;
+  line-height: 33px;
+  font-family: "Open Sans", sans-serif;
+}
+
+header .logo {
+  float: left;
+}
+
+header .header-center-section {
+  float: inline-start;
+  margin-top: 10px;
+  margin: 10px 0px 0px 15px;
+}
+
+header .header-search-section {
+  float: right;
+  margin: 10px 20px 0 0;
+  line-height: 40px;
+}
+
+header .header-center-section a {
+  color: #ffff;
+  text-decoration: none;
+}
+
+header .header-center-section .head-hero-text {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+header .header-center-section .head-sub-text {
+  font-size: 16px;
+}
+
+header .header-search-section input {
+  background: url("./assets/search.png");
+  background-repeat: no-repeat;
+  background-position: left;
+  font-size: 16px;
+  border-radius: 4px;
+  border: 1px solid #9ea4aa;
+  width: 100%;
+  padding: 10px 8px 10px 40px;
+}
+
+header .header-search-section a {
+  color: white;
+  margin: 2px 0px 0px 30px;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+header .header-search-section a:hover {
+  text-decoration: underline;
+}
+
+/* End of Header Styles */
+
+/* header-bottom styles */
+
+/* Header Bottom Navigation */
+.header-bottom {
+  clear: both;
+  margin-top: 12px;
+  padding:10px 0 10px 10px;
+  text-align: center;
+  width: 100%; 
+}
+
+.header-bottom ul {
+  list-style: none;
+}
+
+.header-bottom li {
+  float: left; 
+  margin-right: 8px;
+}
+
+.header-bottom a {
+  text-decoration: none;
+  color: #5F6368;
+  font-weight: 500;
+  padding: 8px 12px;
+  font-size: 16px;
+  display: block;
+  font-weight: 600;
+
+}
+
+.header-bottom a:hover {
+  text-decoration: underline;
+}
+
+
+.sidebar-social-links{
+  float:right;
+}
+
+.sidebar-social-links a{
+  display: inline;
+}
+
